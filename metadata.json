@@ -1,0 +1,6 @@
+{
+  "name": "Ministry of Posts and Telecommunications (MPTC)",
+  "description": "Official government portal of the Ministry of Posts and Telecommunications of Cambodia featuring digital services, announcements, news, leadership, departments, publications, and multimedia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
